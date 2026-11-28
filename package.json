@@ -1,0 +1,10 @@
+{
+  "name": "docx-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Word 生成の共通部品（docx は呼び出し側から渡す）",
+  "main": "index.js",
+  "scripts": { "test": "node --test test/" },
+  "peerDependencies": { "docx": "^9.0.0" },
+  "devDependencies": { "docx": "^9.15.4" }
+}
